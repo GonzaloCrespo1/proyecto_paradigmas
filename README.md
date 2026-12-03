@@ -59,15 +59,15 @@ Patrones implementados: State, Observer, Singleton, Command, Strategy y Factory.
 
 ```
 Assets/_Project/
-  Scenes/      escenas
+  Scenes/      escena del juego
   Scripts/
-    Core/      flujo de la partida y eventos
-    Gameplay/  terreno, armas, proyectiles y vida
+    Core/      flujo de la partida (estados), órdenes y eventos
+    Gameplay/  apuntado, disparo, cámara y escenario
     AI/        bot
     UI/        interfaz
-  Data/        datos de armas y configuración
-  Prefabs/     prefabs
-docs/          diseño, cuaderno de desarrollo y entregas
+  Materials/   materiales
+  Shaders/     shaders
+docs/          cuaderno de desarrollo y UML
 ```
 
 ## Convenciones de código
