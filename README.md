@@ -1,9 +1,42 @@
 # Hill Slingers
 
-Artillería 3D por turnos contra un bot que aprende. Proyecto final de la asignatura Paradigmas y Técnicas de Programación (ICAI, curso 26/27), desarrollado por Mateo Gómez-Acebo y Gonzalo Crespo Comín.
+Artillería 3D por turnos contra un bot que aprende. Proyecto final de la asignatura Paradigmas y Técnicas de Programación (ICAI, curso 26/27).
 
-- **Unity:** la misma versión para los dos (el enunciado pide 6000.6.8f1).
-- **Documentación:** `docs/Hill_Slingers_Cuaderno.docx` (cuaderno de desarrollo). Solo una persona lo edita a la vez.
+## Integrantes
+
+- **Mateo Gómez-Acebo Girardet**
+- **Gonzalo Crespo Comín**
+
+Repositorio: https://github.com/GonzaloCrespo1/proyecto_paradigmas
+
+## El juego
+
+El jugador y el bot están cada uno en su colina, con una colina grande en medio que oculta al rival. Solo se ve una columna de luz sobre su zona y una guía corta del propio tiro, así que hay que estimar ángulo y fuerza y corregir turno a turno.
+
+**Hecho:** bucle de partida con menú, turnos, fin y reinicio; apuntado con teclado y bot; física del disparo; cámaras, rival oculto, escenario e interfaz.
+**Previsto:** vida y daño, victoria y derrota, armas con habilidades y bot que aprende (hoy elige su tiro al azar).
+
+## Diseño de arquitectura
+
+- Diagrama de clases UML: [PDF](docs/uml/Hill_Slingers_UML_parcial.pdf) y [fuente de draw.io](docs/uml/Hill_Slingers_UML_parcial.drawio)
+- Descripción del proyecto (objetivo, funcionamiento y esquema general): dentro del [zip de la Entrega 1](docs/entrega1/1_MateoGomezAcebo_GonzaloCrespoComin_HillSlingers_26_27.zip)
+- Cuaderno de desarrollo por fases: [docs/pdf](docs/pdf)
+
+Patrones implementados: State, Observer, Singleton, Command, Strategy y Factory.
+
+## Cómo ejecutarlo
+
+1. Abrir la carpeta del repositorio con Unity **6000.6.7f1**.
+2. Abrir la escena de `Assets/_Project/Scenes` y pulsar Play.
+
+| Tecla | Acción |
+|---|---|
+| Espacio (en el menú) | Empezar la partida |
+| W / S o flechas | Elevación |
+| A / D o flechas | Giro horizontal |
+| Espacio (mantener) | Cargar la fuerza |
+| Enter | Disparar |
+| R (al terminar) | Reiniciar |
 
 ## Cómo trabajamos
 
@@ -35,7 +68,7 @@ Assets/_Project/
     UI/        interfaz
   Data/        datos de armas y configuración
   Prefabs/     prefabs
-docs/          cuaderno de desarrollo y diseño
+docs/          diseño, cuaderno de desarrollo y entregas
 ```
 
 ## Convenciones de código
