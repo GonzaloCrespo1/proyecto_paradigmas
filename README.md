@@ -19,7 +19,6 @@ El jugador y el bot están cada uno en su colina, con una colina grande en medio
 ## Diseño de arquitectura
 
 - Diagrama de clases UML: [PDF](docs/uml/Hill_Slingers_UML_parcial.pdf) y [fuente de draw.io](docs/uml/Hill_Slingers_UML_parcial.drawio)
-- Descripción del proyecto (objetivo, funcionamiento y esquema general): dentro del [zip de la Entrega 1](docs/entrega1/1_MateoGomezAcebo_GonzaloCrespoComin_HillSlingers_26_27.zip)
 - Cuaderno de desarrollo por fases: [docs/pdf](docs/pdf)
 
 Patrones implementados: State, Observer, Singleton, Command, Strategy y Factory.
